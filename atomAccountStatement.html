@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Atom – Account Statement</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap');
+
+    * { box-sizing: border-box; }
+
+    a { text-decoration: none; }
+
+    body {
+      font-family: 'DM Sans', Arial, sans-serif;
+      background-color: #f0f0f0;
+      color: #111111;
+      margin: 0;
+      padding: 0;
+    }
+
+    .outer-td { padding: 40px 32px; }
+    .header-td { padding: 24px 32px 20px; border-bottom: 1px solid #F0F0F0; }
+    .footer-td { padding: 20px 32px; }
+    .email-container { width: 600px; background-color: #ffffff; }
+    .hero-img { width: 600px; max-width: 100%; }
+
+    .body-p {
+      line-height: 18px;
+      margin: 0 0 14.63px 0;
+    }
+
+    .footer-link {
+      font-size: 10px;
+      color: #111111;
+      font-weight: 600;
+      text-decoration: underline;
+      text-underline-offset: 2px;
+      margin: 0 2px;
+    }
+
+     .tx-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 7px;
+      font-family: 'DM Sans', Arial, sans-serif;
+    }
+ 
+    .tx-table th {
+      background-color: #262626;
+      color: #ffffff;
+      font-weight: 600;
+      padding: 10px 8px;
+      text-align: left;
+      white-space: nowrap;
+      border-left: 0.98px solid #F2F2F2;
+      border-right: none;
+      border-top: none;
+      border-bottom: none;
+    }
+ 
+    .tx-table th:first-child {
+      border-left: none;
+    }
+ 
+    .tx-table td {
+      padding: 10px 8px;
+      border-left: 0.98px solid #D0D7E8;
+      border-right: none;
+      border-top: none;
+      border-bottom: none;
+      color: #404040;
+      vertical-align: top;
+      font-size: 7px;
+      line-height: 14px;
+    }
+ 
+    .tx-table td:first-child {
+      border-left: none;
+    }
+
+    @media (max-width: 620px) {
+      .outer-td { padding: 20px 24px; }
+      .email-container { width: 100%; }
+      .header-td { padding: 20px 20px 16px; }
+      .summary-td { padding: 24px 20px !important; }
+      .footer-td { padding: 18px 20px; }
+      .hero-img { width: 100%; }
+      .footer-col {
+        display: block !important;
+        width: 100% !important;
+        text-align: center !important;
+        padding: 5px 0 !important;
+      }
+      .footer-links-col {
+        padding-left: 0 !important;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="width: 100%; background-color: #FAFAFC;">
+    <tr>
+      <td class="outer-td" align="center">
+
+        <table class="email-container" role="presentation" width="600" cellpadding="0" cellspacing="0" border="0" style="background-color: #ffffff;">
+          <tr>
+            <td class="email-shell" style="padding-left: 32px; padding-right: 32px;">
+              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">   
+          <tr>
+            <tr>
+                <td style="border-bottom:1px solid #F0F0F0;padding:24px 0 20px;">
+                    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+                      <tr>
+                        <td style="vertical-align:middle;">
+                          <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+                            <tr>
+                              <td style="padding-right:6px;vertical-align:middle;width:30px;">
+                                <img src="https://res.cloudinary.com/dmpuelu8g/image/upload/v1779350970/atom_logo_ciwm77.png" alt="Atom" width="30" height="30">
+                              </td>
+                              <td style="vertical-align:middle;">
+                                <span style="font-size:20px;font-weight:900;font-family:'DM Sans',Arial,sans-serif;color:#000000;">Atom</span>
+                              </td>
+                              <td align="right" style="vertical-align:middle;">
+                                <p style="font-size:9px;color:#121212;margin:0;line-height:16px;font-family:'DM Sans',Arial,sans-serif;text-align:right;">
+                                  Address:<br>
+                                  No 75, Olonode street, Yaba-Alagomeji
+                                </p>
+                              </td>
+                            </tr>
+                          </table>
+                      </tr>
+                    </table>
+                </td>
+            </tr>
+          <tr>
+            <td style="height: 20px; line-height: 20px; font-size: 0; padding: 0; mso-line-height-rule: exactly;">&nbsp;</td>
+          </tr>
+
+          <tr>
+           <td>
+            <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+              <tr>
+                
+                <td style="padding:20px 0; vertical-align:middle; width:50%;">
+                  <p style="font-size:10px;font-weight:700;color:#000000;margin:0 0 8px;font-family:'DM Sans',Arial,sans-serif;letter-spacing:0.5px;">CUSTOMER STATEMENT</p>
+                  <p style="font-size:12px;font-weight:800;color:#0057FF;margin:0;font-family:'DM Sans',Arial,sans-serif;">{{first_name}} {{last_name}}</p>
+                </td>
+
+                
+                <td style="width:1px; padding:20px 12px; vertical-align:middle;">
+                  <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="1" height="40">
+                    <tr>
+                      <td style="width:1px; height:40px; border-left:1px solid #F2F2F2; font-size:0; line-height:0;">&nbsp;</td>
+                    </tr>
+                  </table>
+                </td>
+
+                
+                <td style="padding:20px 0; vertical-align:middle; width:50%;">
+                  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+                    <tr>
+                      <td style="font-size:10px;color:#000000;font-family:'DM Sans',Arial,sans-serif;padding-bottom:6px;font-weight:400;white-space:nowrap;padding:0 20px 4px;">Naira balance</td>
+                      <td align="right" style="font-size:11px;color:#000000;font-weight:700;font-family:'DM Sans',Arial,sans-serif;padding-bottom:6px;white-space:nowrap;">{{naira_balance}}</td>
+                    </tr>
+                    <tr>
+                      <td style="font-size:10px;color:#000000;font-family:'DM Sans',Arial,sans-serif;padding-bottom:6px;font-weight:400;white-space:nowrap;padding:0 20px 4px;">USD balance</td>
+                      <td align="right" style="font-size:10px;color:#000000;font-weight:700;font-family:'DM Sans',Arial,sans-serif;padding-bottom:6px;white-space:nowrap;">{{usd_balance}}</td>
+                    </tr>
+                    <tr>
+                      <td style="font-size:10px;color:#000000;font-family:'DM Sans',Arial,sans-serif;font-weight:400;white-space:nowrap;padding:0 20px 4px;">Crypto balance</td>
+                      <td align="right" style="font-size:10px;color:#000000;font-weight:700;font-family:'DM Sans',Arial,sans-serif;white-space:nowrap;">{{crypto_balance}}</td>
+                    </tr>
+                  </table>
+                </td>
+              </tr>
+            </table>
+           </td>
+          </tr>
+ 
+          <tr><td style="height:20px;line-height:20px;font-size:0;padding:0;">&nbsp;</td></tr>
+
+          
+          <tr>
+            <td>
+                <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" >
+                      <tr>
+                        <td style="padding:20px 0 12px;">
+                          <p style="font-size:11px;font-weight:600;color:#000000;margin:0;font-family:'DM Sans',Arial,sans-serif;">
+                            Statement Period: <span style="color:#0057FF;font-weight:800;">{{statement_period}}</span>
+                          </p>
+                        </td>
+                      </tr>
+                       <tr>
+                        <td style="padding:0 0 20px;">
+                          <table class="tx-table" cellpadding="0" cellspacing="0" border="0">
+                            <thead>
+                              <tr>
+                                <th>Date</th>
+                                <th>Transaction ID</th>
+                                <th>Type</th>
+                                <th>Money in</th>
+                                <th>Money out</th>
+                                <th>Balance</th>
+                                <th>Remark</th>
+                              </tr>
+                            </thead>
+                            <tbody>
+                              <tr>
+                                <td style="white-space:nowrap;">01-04-2026 9:34</td>
+                                <td>1223344533579</td>
+                                <td style="white-space:nowrap;">NGN withdrawal</td>
+                                <td style="color:#404040;">----</td>
+                                <td style="white-space:nowrap;">NGN 4,465.56</td>
+                                <td>444.5</td>
+                                <td>You withdrew NGN 4,465.56 into Access bank of Nigeria 0239047596</td>
+                              </tr>
+                              <tr>
+                                <td style="white-space:nowrap;">01-04-2026 9:34</td>
+                                <td>1223344533579</td>
+                                <td style="white-space:nowrap;">ETH Sold</td>
+                                <td style="color:#404040;">----</td>
+                                <td style="white-space:nowrap;">0.3 ETH</td>
+                                <td>444.5</td>
+                                <td>You sold 0.3 ETH for NGN 120,000</td>
+                              </tr>
+                              <tr>
+                                <td style="white-space:nowrap;">01-04-2026 9:34</td>
+                                <td>1223344533579</td>
+                                <td style="white-space:nowrap;">ETH Bought</td>
+                                <td style="color:#404040;">----</td>
+                                <td style="white-space:nowrap;">NGN 4,465.56</td>
+                                <td>444.5</td>
+                                <td>You withdrew NGN 4,465.56 into Access bank of Nigeria 0239047596</td>
+                              </tr>
+                              <tr>
+                                <td style="white-space:nowrap;">01-04-2026 9:34</td>
+                                <td>1223344533579</td>
+                                <td style="white-space:nowrap;">ETH Received</td>
+                                <td style="color:#404040;">----</td>
+                                <td style="white-space:nowrap;">NGN 4,465.56</td>
+                                <td>444.5</td>
+                                <td>You withdrew NGN 4,465.56 into Access bank of Nigeria 0239047596</td>
+                              </tr>
+                              <tr>
+                                <td style="white-space:nowrap;">01-04-2026 9:34</td>
+                                <td>1223344533579</td>
+                                <td style="white-space:nowrap;">ETH Swap</td>
+                                <td style="color:#404040;">----</td>
+                                <td style="white-space:nowrap;">NGN 4,465.56</td>
+                                <td>444.5</td>
+                                <td>You withdrew NGN 4,465.56 into Access bank of Nigeria 0239047596</td>
+                              </tr>
+                              <tr>
+                                <td style="white-space:nowrap;">01-04-2026 9:34</td>
+                                <td>1223344533579</td>
+                                <td style="white-space:nowrap;">Appl Sold</td>
+                                <td style="color:#404040;">----</td>
+                                <td style="white-space:nowrap;">NGN 4,465.56</td>
+                                <td>444.5</td>
+                                <td>You withdrew NGN 4,465.56 into Access bank of Nigeria 0239047596</td>
+                              </tr>
+                              <tr>
+                                <td style="white-space:nowrap;">01-04-2026 9:34</td>
+                                <td>1223344533579</td>
+                                <td style="white-space:nowrap;">BUA Bought</td>
+                                <td style="color:#404040;">----</td>
+                                <td style="white-space:nowrap;">NGN 4,465.56</td>
+                                <td>444.5</td>
+                                <td>You withdrew NGN 4,465.56 into Access bank of Nigeria 0239047596</td>
+                              </tr>
+                              <tr>
+                                <td style="white-space:nowrap;">01-04-2026 9:34</td>
+                                <td>1223344533579</td>
+                                <td style="white-space:nowrap;">Fiat Recieved</td>
+                                <td style="white-space:nowrap;">NGN 4,465.56</td>
+                                <td style="color:#404040;">----</td>
+                                <td>444.5</td>
+                                <td>You withdrew NGN 4,465.56 into Access bank of Nigeria 0239047596</td>
+                              </tr>
+                              <tr>
+                                <td style="white-space:nowrap;">01-04-2026 9:34</td>
+                                <td>1223344533579</td>
+                                <td style="white-space:nowrap;">NGN withdrawal</td>
+                                <td style="color:#404040;">----</td>
+                                <td style="white-space:nowrap;">NGN 4,465.56</td>
+                                <td>444.5</td>
+                                <td>You withdrew NGN 4,465.56 into Access bank of Nigeria 0239047596</td>
+                              </tr>
+                              <tr>
+                                <td style="white-space:nowrap;">01-04-2026 9:34</td>
+                                <td>1223344533579</td>
+                                <td style="white-space:nowrap;">NGN withdrawal</td>
+                                <td style="color:#404040;">----</td>
+                                <td style="white-space:nowrap;">NGN 4,465.56</td>
+                                <td>444.5</td>
+                                <td>You withdrew NGN 4,465.56 into Access bank of Nigeria 0239047596</td>
+                              </tr>
+                              <tr>
+                                <td style="white-space:nowrap;">01-04-2026 9:34</td>
+                                <td>1223344533579</td>
+                                <td style="white-space:nowrap;">NGN withdrawal</td>
+                                <td style="color:#404040;">----</td>
+                                <td style="white-space:nowrap;">NGN 4,465.56</td>
+                                <td>444.5</td>
+                                <td>You withdrew NGN 4,465.56 into Access bank of Nigeria 0239047596</td>
+                              </tr>
+                              <tr>
+                                <td style="white-space:nowrap;">01-04-2026 9:34</td>
+                                <td>1223344533579</td>
+                                <td style="white-space:nowrap;">NGN withdrawal</td>
+                                <td style="color:#404040;">----</td>
+                                <td style="white-space:nowrap;">NGN 4,465.56</td>
+                                <td>444.5</td>
+                                <td>You withdrew NGN 4,465.56 into Access bank of Nigeria 0239047596</td>
+                              </tr>
+                              <tr>
+                                <td style="white-space:nowrap;">01-04-2026 9:34</td>
+                                <td>1223344533579</td>
+                                <td style="white-space:nowrap;">NGN withdrawal</td>
+                                <td style="color:#404040;">----</td>
+                                <td style="white-space:nowrap;">NGN 4,465.56</td>
+                                <td>444.5</td>
+                                <td>You withdrew NGN 4,465.56 into Access bank of Nigeria 0239047596</td>
+                              </tr>
+                            </tbody>
+                          </table>
+                        </td>
+                      </tr>                
+                </table>
+            </td>
+          </tr>
+
+         
+          <tr>
+            <td style="padding-top: 24px;">
+              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+                <tr>
+                  <td class="footer-td" style="background-color: #FAFAFC; border-radius: 10px; box-shadow: 0 1px 4px rgba(0,0,0,0.05);">
+                    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+                      <tr>
+                        <td style="vertical-align: middle; white-space: nowrap;" class="footer-col">
+                          <p style="font-size: 12px; color: #414345; margin: 0;">Got questions &amp; concerns ?</p>
+                        </td>
+                        <td class="footer-col" align="center" style="vertical-align: middle; width: 100%;">
+                          <a href="mailto:support@beam.app" title="Email">
+                            <img src="https://res.cloudinary.com/dmpuelu8g/image/upload/v1779350974/mail_cdogwo.png" alt="Email" width="24" height="24">
+                          </a>
+                          <a href="https://instagram.com/beam" title="Instagram" style="margin-left:6px;">
+                            <img src="https://res.cloudinary.com/dmpuelu8g/image/upload/v1779350972/instagram_uvvoa4.png" alt="Instagram" width="24" height="24">
+                          </a>
+                          <a href="https://facebook.com/beam" title="Facebook" style="margin-left:6px;">
+                            <img src="https://res.cloudinary.com/dmpuelu8g/image/upload/v1779350971/facebook_ypsvhx.png" alt="Facebook" width="24" height="24">
+                          </a>
+                          <a href="https://x.com/beam" title="X" style="margin-left:6px;">
+                            <img src="https://res.cloudinary.com/dmpuelu8g/image/upload/v1779350974/X_backtg.png" alt="X" width="24" height="24">
+                          </a>
+                        </td>
+                        <td align="right" style="vertical-align: middle; white-space: nowrap; padding-left: 10px;" class="footer-col footer-links-col">
+                          <a href="#" class="footer-link">Help Center</a>
+                          <span style="color:#ccc;">|</span>
+                          <a href="#" class="footer-link">Terms</a>
+                          <span style="color:#ccc;">|</span>
+                          <a href="#" class="footer-link">Privacy</a>
+                        </td>
+                      </tr>
+                    </table>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+              </table>
+            </td>
+          </tr>
+        </table>
+
+      </td>
+    </tr>
+  </table>
+
+</body>
+</html>
